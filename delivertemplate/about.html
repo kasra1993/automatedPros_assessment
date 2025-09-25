@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deliver X</title>
+    <meta
+      name="description"
+      content="About page clone scaffold built with HTML, Bootstrap, SCSS, and GSAP."
+    />
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Metropolis:wght@100;200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- App CSS -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-custom" id="siteNav">
+      <div class="container container-custom">
+        <div class="logo-wrap">
+          <img
+            class="img-fluid btn-image"
+            src="assets/img/Logo.svg"
+            alt="Story image"
+          />
+        </div>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">About</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+            <li class="nav-item mega position-static">
+              <a
+                href="#"
+                class="nav-link d-flex align-items-center"
+                id="pagesToggle"
+                role="button"
+              >
+                Pages
+                <span class="chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M6 9l6 6 6-6"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </a>
+
+              <!-- Mega menu -->
+              <div class="mega-menu shadow-sm rounded-4">
+                <div class="row">
+                  <div class="col-12 col-md-3">
+                    <h6 class="menu-title-one text-uppercase">Menu</h6>
+                    <ul class="list-unstyled menu-col">
+                      <li><a href="#">Home</a></li>
+                      <li><a href="#">About</a></li>
+                      <li><a href="#">Contact</a></li>
+                      <li><a href="#">Blog</a></li>
+                      <li><a href="#">Blog Posts</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="col-12 col-md-3 no-title">
+                    <ul class="list-unstyled menu-col">
+                      <li><a href="#">Plans</a></li>
+                      <li><a href="#">Plan Single</a></li>
+                      <li><a href="#">Register</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="col-12 col-md-3">
+                    <h6 class="menu-title-two text-uppercase">Utility Pages</h6>
+                    <ul class="list-unstyled menu-col">
+                      <li><a href="#">Start Here</a></li>
+                      <li><a href="#">Styleguid</a></li>
+                      <li><a href="#">Password Protected</a></li>
+                      <li><a href="#">404 Not Found</a></li>
+                      <li><a href="#">Licenses</a></li>
+                      <li><a href="#">Change Log</a></li>
+                      <li class="highlight">
+                        <a href="#">Browse More Templates</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="#">Cart(0)</a></li>
+          </ul>
+          <div class="d-flex ms-lg-3 gap-3" data-animate="buttons">
+            <a class="btn btn-glass-left btn-sm" href="#">Download App</a>
+            <a class="btn btn-glass-right btn-sm" href="#">Register</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero section">
+      <div class="container container-custom">
+        <div class="hero-grid">
+          <div class="hero-col-left">
+            <div class="hero-copy">
+              <h3 class="hero-eyebrow">About Deliver X</h3>
+              <h1 class="hero-title">
+                We are here to help<br />
+                amazing restaurants<br />
+                get great customers
+              </h1>
+              <p class="hero-lead">
+                At morbi adipiscing sit sed consectetur senectus Dignissim sed
+                amet tincidunt vitae ultricies ultrices amet fermentum amet
+                neque et id sed lacinia massa pretium aliquam libero et.
+              </p>
+            </div>
+          </div>
+
+          <div class="hero-col-right">
+            <div class="hero-art">
+              <img
+                class="hero-bg"
+                src="assets/img/Delivery-photo-1.png"
+                alt="Delivery background"
+              />
+              <div class="hero-img-wrap hero-img-wrap-left">
+                <img
+                  class="hero-img hero-img-left"
+                  src="assets/img/DuplerBurger.png"
+                  alt="Delivery photo"
+                />
+              </div>
+              <div class="hero-img-wrap hero-img-wrap-right">
+                <img
+                  class="hero-img hero-img-right"
+                  src="assets/img/DeliveryTime.svg"
+                  alt="Explore map"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt section-metrics">
+      <div class="container container-custom">
+        <div class="metrics-row">
+          <div class="metric items-left" data-stagger>
+            <div class="card-metric">
+              <div class="display-5 fw-bold">
+                10M<span class="metric-symbol">+</span>
+              </div>
+              <div class="text-muted text-muted-dark">Happy customers</div>
+            </div>
+          </div>
+          <div class="metric items-center" data-stagger>
+            <div class="card-metric">
+              <div class="display-5 fw-bold">
+                500k<span class="metric-symbol">+</span>
+              </div>
+              <div class="text-muted text-muted-dark">
+                Restaurants available
+              </div>
+            </div>
+          </div>
+          <div class="metric items-center" data-stagger>
+            <div class="card-metric">
+              <div class="display-5 fw-bold">
+                30M<span class="metric-symbol">+</span>
+              </div>
+              <div class="text-muted text-muted-dark">
+                Successful deliveries
+              </div>
+            </div>
+          </div>
+          <div class="metric items-right" data-stagger>
+            <div class="card-metric">
+              <div class="display-5 fw-bold">
+                99.9<span class="metric-symbol">%</span>
+              </div>
+              <div class="text-muted text-muted-dark">
+                Customer satisfaction
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story-image-text-section">
+      <div class="story-section-container">
+        <div class="story-image-container">
+          <img
+            src="assets/img/Delivery-photo-2.jpeg"
+            alt="Your image description"
+            class="animated-image"
+          />
+        </div>
+        <div class="story-text-container">
+          <h3 class="story-eyebrow">About us</h3>
+          <h1 class="story-title">Our company started back in 2016</h1>
+          <p class="story-lead">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+            accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+            quae ab illo inventore veritatis et quasi architecto beatae vitae
+            dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit
+            aspernatur aut odit aut fugit, sed quia consequuntur magni dolores
+            eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est,
+            qui dolorem ipsum quia dolor sit amet, consectetur.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section
+      class="story-image-text-section story-image-text-section--image-right story-image-text-section--less-top"
+    >
+      <div class="story-section-container">
+        <div class="story-image-container">
+          <img
+            src="assets/img/ExploreMap.jpeg"
+            alt="Your image description"
+            class="animated-image"
+          />
+        </div>
+        <div class="story-text-container">
+          <h3 class="story-eyebrow">Our Mission</h3>
+          <h1 class="story-title">
+            Our mission is to disrupt the food industry
+          </h1>
+          <p class="story-lead">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+            accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+            quae ab illo inventore veritatis et quasi architecto beatae vitae
+            dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit
+            aspernatur aut odit aut fugit.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey-box-text-section">
+      <div class="journey-section-container">
+        <div class="journey-text-container">
+          <h3 class="journey-eyebrow">Our journey</h3>
+          <h1 class="journey-title">
+            It has been a long but incredible journey
+          </h1>
+          <p class="journey-lead">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit tortor eu
+            egestas morbi sem vulputate etiam facilisis pellentesque ut quis.
+          </p>
+          <div class="d-flex" data-animate="buttons">
+            <a class="btn btn-journey btn-sm" href="#">Download app</a>
+          </div>
+        </div>
+
+        <div class="journey-boxes">
+          <div class="journey-box-container">
+            <div class="journey-box">
+              <h3 class="journey-box-eyebrow">2016</h3>
+              <h2 class="journey-box-title">Deliver X was founded</h2>
+              <p class="journey-box-lead">
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+                quae ab illo inventore veritatis et quasi architecto beatae
+                vitae dicta sunt explicabo. Nemo enim ipsam.
+              </p>
+            </div>
+          </div>
+          <div class="journey-box-container">
+            <div class="journey-box">
+              <h3 class="journey-box-eyebrow">2018</h3>
+              <h2 class="journey-box-title">
+                Raised Series A at $50M valuation
+              </h2>
+              <p class="journey-box-lead">
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+                quae ab illo inventore veritatis et quasi architecto beatae
+                vitae dicta sunt explicabo. Nemo enim ipsam.
+              </p>
+            </div>
+          </div>
+          <div class="journey-box-container">
+            <div class="journey-box">
+              <h3 class="journey-box-eyebrow">2019</h3>
+              <h2 class="journey-box-title">
+                Raised Series B at $600M valuation
+              </h2>
+              <p class="journey-box-lead">
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+                quae ab illo inventore veritatis et quasi architecto beatae
+                vitae dicta sunt explicabo. Nemo enim ipsam.
+              </p>
+            </div>
+          </div>
+          <div class="journey-box-container">
+            <div class="journey-box">
+              <h3 class="journey-box-eyebrow">2022</h3>
+              <h2 class="journey-box-title">
+                Raised Series C at $3B valuation
+              </h2>
+              <p class="journey-box-lead">
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+                quae ab illo inventore veritatis et quasi architecto beatae
+                vitae dicta sunt explicabo. Nemo enim ipsam.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="partners-section">
+      <div class="container-fluid">
+        <!-- Partners Introduction -->
+        <div class="partners-intro" id="partnersIntro">
+          <h2 class="partners-intro-eyebrow">Our Partners</h2>
+          <h2 class="partners-intro-title">
+            We don’t walk alone, Deliver X works thanks to our partners
+          </h2>
+          <p class="partners-intro-lead">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit tortor eu
+            egestas morbi sem vulputate etiam facilisis pellentesque ut quis.
+          </p>
+        </div>
+
+        <!-- Partners Columns -->
+        <div class="partners-container">
+          <div class="row justify-content-between">
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="partner-column" id="partner1">
+                <div class="partner-image">
+                  <img src="assets/img/Customers.svg" alt="Partner 1" />
+                </div>
+                <h3 class="partner-title">Customers</h3>
+                <p class="partner-subtitle">
+                  Lorem ipsum dolor sit amet consectetur adipiscing eli mattis
+                  sit phasellus mollis sit aliquam sit nullam.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="partner-column" id="partner2">
+                <div class="partner-image">
+                  <img src="assets/img/resturant.svg" alt="Partner 2" />
+                </div>
+                <h3 class="partner-title">Resturant</h3>
+                <p class="partner-subtitle">
+                  Lorem ipsum dolor sit amet consectetur adipiscing eli mattis
+                  sit phasellus mollis sit aliquam sit nullam.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="partner-column" id="partner3">
+                <div class="partner-image">
+                  <img src="assets/img/riders.svg" alt="Partner 3" />
+                </div>
+                <h3 class="partner-title">riders</h3>
+                <p class="partner-subtitle">
+                  Lorem ipsum dolor sit amet consectetur adipiscing eli mattis
+                  sit phasellus mollis sit aliquam sit nullam.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-section">
+      <div class="container-fluid">
+        <!-- News Introduction -->
+        <div class="news-intro" id="newsIntro">
+          <h2 class="news-intro-eyebrow">Latest News & Updates</h2>
+          <p class="news-intro-title">
+            See what the press says about Deliver X
+          </p>
+        </div>
+
+        <div class="news-container">
+          <div class="news-row">
+            <div class="news-box" id="news1">
+              <img
+                src="assets/img/company4.svg"
+                alt="Company 1"
+                class="news-image"
+              />
+              <h3 class="news-title">
+                Deliver X raises $26M in series B funding for growth
+              </h3>
+              <div class="news-footer">
+                <a href="#" class="news-read-more">Read More</a>
+                <div class="news-date">January 22, 2023</div>
+              </div>
+            </div>
+
+            <div class="news-box" id="news2">
+              <img
+                src="assets/img/company2.svg"
+                alt="Company 2"
+                class="news-image"
+              />
+              <h3 class="news-title">
+                Deliver X claims to be the #1 player in the delivery industry
+              </h3>
+              <div class="news-footer">
+                <a href="#" class="news-read-more">Read More</a>
+                <div class="news-date">Nov 15, 2022</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="news-row">
+            <div class="news-box" id="news3">
+              <img
+                src="assets/img/company1.svg"
+                alt="Company 3"
+                class="news-image"
+              />
+              <h3 class="news-title">
+                Introducing curbside ordering with Deliver X
+              </h3>
+              <div class="news-footer">
+                <a href="#" class="news-read-more">Read More</a>
+                <div class="news-date">Sep 18, 2022</div>
+              </div>
+            </div>
+
+            <div class="news-box" id="news4">
+              <img
+                src="assets/img/company3.svg"
+                alt="Company 4"
+                class="news-image"
+              />
+              <h3 class="news-title">
+                Introducing the Square POS integration with Deliver X
+              </h3>
+              <div class="news-footer">
+                <a href="#" class="news-read-more">Read More</a>
+                <div class="news-date">Mar 12, 2023</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <div class="footer-brand">
+            <span class="footer-logo-wrap">
+              <img
+                class="footer-logo"
+                src="assets/img/Logo.svg"
+                alt="Story image"
+              />
+            </span>
+            <p class="footer-text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do
+              eiusmod tempor incididunt ut.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <a href="#" class="btn-footer btn-footer--ghost">
+            <i class="fa-brands fa-apple" aria-hidden="true"></i>
+            <span>Download for IOS</span>
+          </a>
+
+          <a href="#" class="btn-footer btn-footer--primary">
+            <i class="fa-brands fa-android" aria-hidden="true"></i>
+            <span>Download for Android</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!--Footer Mega menu -->
+    <div class="footer-custom">
+      <div class="mega-menu">
+        <div class="row">
+          <div class="col-12 col-md-1">
+            <h6 class="menu-title-one">Menu</h6>
+            <ul class="list-unstyled menu-col">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Blog Posts</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-2 no-title">
+            <ul class="list-unstyled menu-col">
+              <li><a href="#">Plans</a></li>
+              <li><a href="#">Plan Single</a></li>
+              <li><a href="#">Register</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <h6 class="menu-title-two">Utility Pages</h6>
+            <ul class="list-unstyled menu-col">
+              <li><a href="#">Start Here</a></li>
+              <li><a href="#">Styleguid</a></li>
+              <li><a href="#">Password Protected</a></li>
+              <li><a href="#">404 Not Found</a></li>
+              <li><a href="#">Licenses</a></li>
+              <li><a href="#">Change Log</a></li>
+              <li class="highlight">
+                <a href="#">Browse More Templates</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <h6 class="menu-title-three">Availability</h6>
+            <div class="image-grid">
+              <div class="image-item">
+                <img src="assets/img/SanFransisco.svg" alt="Product 1" />
+                <span class="image-name">San Fransisco, CA</span>
+              </div>
+              <div class="image-item">
+                <img src="assets/img/NewYork.svg" alt="Product 2" />
+                <span class="image-name">New York, NY</span>
+              </div>
+              <div class="image-item">
+                <img src="assets/img/LosAngeles.svg" alt="Product 3" />
+                <span class="image-name">Los Angeles, CA</span>
+              </div>
+              <div class="image-item">
+                <img src="assets/img/Seattle.svg" alt="Product 4" />
+                <span class="image-name">Seattle, WA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright-bar">
+      Copyright © Deliver X | Designed by &nbsp;<span class="accent">
+        BRIX Templates &nbsp;</span
+      >
+      - Powered by
+      <span class="accent">&nbsp;Webflow&nbsp;</span>
+    </div>
+    <!-- Bootstrap JS + GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

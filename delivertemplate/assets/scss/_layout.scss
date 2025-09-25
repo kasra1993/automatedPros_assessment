@@ -1,0 +1,323 @@
+@use "variables" as *;
+@use "typography" as *;
+html,
+body {
+  background: $bg-main;
+  color: $text;
+  font-family: "Metropolis", sans-serif;
+}
+
+.container-custom {
+  max-width: 1222px;
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.section {
+  padding: 96px 0;
+  @media (max-width: 991.98px) {
+    padding: 72px 0;
+  }
+  @media (max-width: 575.98px) {
+    padding: 56px 0;
+  }
+}
+
+.navbar-custom {
+  position: relative;
+  z-index: $z-nav;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  background: transparent;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  --bg-y: -100%;
+  transition: transform 0.5s ease;
+}
+
+.navbar-custom::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  background: $bg-main;
+  border-radius: inherit;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+  transform: translateY(var(--bg-y));
+  will-change: transform;
+  z-index: 0;
+}
+
+.navbar-custom > .container,
+.navbar-custom .container-custom {
+  position: relative;
+  z-index: 1;
+}
+
+.navbar-custom.nav--hidden {
+  transform: translateY(-100%);
+}
+
+.navbar-custom.nav--shadow {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+  transition: box-shadow 0.25s ease;
+}
+.navbar-custom .navbar-nav {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.navbar-custom .nav-link {
+  color: #000;
+  font-size: 1rem;
+  font-weight: 600;
+  &:hover {
+    color: rgba(255, 64, 0);
+  }
+}
+
+.navbar-custom .nav-link.active {
+  color: $brand-accent;
+}
+
+.navbar-custom .btn-glass {
+  color: #000;
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+/* Mega menu base */
+.navbar-custom {
+  .nav-item.mega {
+    position: static;
+  }
+
+  .nav-item.mega .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.1rem;
+  }
+
+  .nav-item.mega .chevron svg {
+    transition: transform 0.25s ease;
+  }
+
+  /* Dropdown panel */
+  .mega-menu {
+    position: absolute;
+    top: 70%;
+    right: 20%;
+    z-index: 1000;
+    width: min(580px, 96vw);
+    height: min(500px, 96vw);
+    margin-top: 0.5rem;
+    padding: 1.25rem 1.25rem;
+    background: #fff;
+    color: #000;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 1rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: opacity 0.5s ease, transform 1s, visibility 2s linear 1s;
+  }
+
+  .nav-item.mega:hover .mega-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition: opacity 0.5s ease, transform 1s ease, visibility 0s;
+  }
+
+  .nav-item.mega:hover .chevron svg {
+    transform: rotate(-180deg);
+  }
+
+  .mega-menu .menu-col li {
+    padding: 0.5rem 0;
+    font-size: 18px;
+    font-weight: 400;
+  }
+  .mega-menu a {
+    color: #5e5e5e;
+    text-decoration: none;
+  }
+  .mega-menu a:hover {
+    color: rgba(255, 64, 0);
+  }
+  .mega-menu .highlight a {
+    color: rgba(255, 64, 0);
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-bottom: 3px solid;
+    padding-bottom: 0.25rem;
+    &:hover {
+      color: #000;
+    }
+  }
+
+  .mega-menu .menu-col {
+    padding: 1rem;
+  }
+
+  .mega-menu .menu-title-one {
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-top: 32px;
+    margin-bottom: 14px;
+    margin-left: 1rem;
+  }
+  .mega-menu .menu-title-two {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-top: 32px;
+    margin-bottom: 14px;
+    padding-left: 1rem;
+  }
+  .mega-menu .no-title .menu-col {
+    margin-top: 68px;
+  }
+
+  @media (max-width: 991.98px) {
+    .mega-menu {
+      position: static;
+      width: 100%;
+      margin: 0.5rem 0 0 0;
+      transform: none;
+      opacity: 1;
+      visibility: visible;
+      background: #fff;
+      border-radius: 0.75rem;
+    }
+    .nav-item.mega:not(.open) .mega-menu {
+      display: none;
+    }
+  }
+}
+
+.footer-custom {
+  .footer-item.mega {
+    position: static;
+    background: $bg-alt;
+  }
+
+  /* Dropdown panel */
+  .mega-menu {
+    position: relative;
+    max-width: 1222px;
+    margin: 0 auto;
+    margin-top: 0.5rem;
+    border-bottom: 1px solid rgba(85, 85, 85, 0.12);
+    padding-bottom: 8rem;
+    padding-top: 4rem;
+    color: #000;
+  }
+
+  /* Links inside mega */
+  .mega-menu .menu-col li {
+    padding: 0.3rem 0;
+    font-size: 18px;
+    font-weight: 400;
+  }
+  .mega-menu a {
+    color: #5e5e5e;
+    text-decoration: none;
+  }
+  .mega-menu a:hover {
+    color: rgba(255, 64, 0);
+  }
+  .mega-menu .highlight a {
+    color: rgba(255, 64, 0);
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-bottom: 3px solid;
+    padding-bottom: 0.25rem;
+    &:hover {
+      color: #000;
+    }
+  }
+
+  .mega-menu .menu-title-one {
+    text-align: left;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    margin-top: 32px;
+    margin-bottom: 14px;
+  }
+  .mega-menu .menu-title-two {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    margin-top: 32px;
+    margin-bottom: 14px;
+  }
+  .mega-menu .no-title .menu-col {
+    margin-top: 68px;
+  }
+
+  /*image column */
+  .mega-menu .menu-title-three {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    margin-top: 32px;
+    margin-bottom: 14px;
+  }
+
+  .mega-menu .image-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 0.75rem;
+    padding: 1rem;
+    margin-top: 0;
+  }
+
+  .mega-menu .image-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    text-align: left;
+  }
+
+  .mega-menu .image-item img {
+    width: 80px;
+    height: auto;
+    flex: 0 0 48px;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 24px;
+  }
+
+  .mega-menu .image-item .image-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000000;
+    line-height: 1.2;
+    white-space: normal;
+  }
+
+  @media (max-width: 768px) {
+    .mega-menu .image-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      padding: 0.75rem;
+    }
+
+    .mega-menu .image-item img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .mega-menu .image-item .image-name {
+      font-size: 0.8rem;
+    }
+  }
+}

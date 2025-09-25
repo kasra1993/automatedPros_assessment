@@ -1,0 +1,16 @@
+@use "variables" as *;
+@use "typography" as *;
+@mixin clamp($prop, $min, $pref, $max) {
+  #{$prop}: clamp(#{$min}, #{$pref}, #{$max});
+}
+
+@mixin card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.04),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 1px solid $border;
+  border-radius: $radius-xl;
+  backdrop-filter: blur(6px);
+}

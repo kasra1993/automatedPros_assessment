@@ -1,0 +1,29 @@
+@use "variables" as *;
+@use "mixins" as *;
+@use "layout";
+@use "components";
+@use "animations";
+@use "typography" as *;
+
+.js {
+  .hero .hero-eyebrow,
+  .hero .hero-title,
+  .hero .hero-lead {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  .hero .hero-bg {
+    opacity: 0;
+    transform: scale(0.9);
+    transform-origin: 50% 50%;
+  }
+  .hero .hero-img-left {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+  .hero .hero-img-right {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}

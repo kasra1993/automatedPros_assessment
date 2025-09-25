@@ -1,0 +1,13 @@
+{
+  "name": "deliver-about-clone",
+  "version": "1.0.0",
+  "description": "Pixel-perfect replication scaffold of Deliver Template About page using HTML, Bootstrap, SCSS, and GSAP.",
+  "private": true,
+  "scripts": {
+    "sass:watch": "sass assets/scss/main.scss assets/css/main.css --watch --style=expanded --no-source-map",
+    "sass:build": "sass assets/scss/main.scss assets/css/main.css --style=compressed --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}
